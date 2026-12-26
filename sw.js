@@ -4,12 +4,13 @@
  * Armazena 100% dos módulos, questões, leis e resumos no Cache do aparelho.
  */
 
-const CACHE_NAME = 'portal-tic-pwa-v1.4';
+const CACHE_NAME = 'portal-tic-pwa-v1.5';
 
 const CORE_ASSETS = [
   './',
   './index.html',
   './quiz.html',
+  './multipla.html',
   './fichas.html',
   './resumos.html',
   './leis.html',
